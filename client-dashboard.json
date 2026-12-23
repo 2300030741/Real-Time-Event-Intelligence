@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "evidence_kind": "live_Streamlit_AppTest_with_native_Spark_SQL",
+  "pages": [
+    {
+      "page": "Overview",
+      "charts": 3,
+      "metrics": 4,
+      "tables": 0,
+      "status": "passed"
+    },
+    {
+      "page": "Audience",
+      "charts": 3,
+      "metrics": 3,
+      "tables": 3,
+      "status": "passed"
+    },
+    {
+      "page": "Event Explorer",
+      "charts": 0,
+      "metrics": 0,
+      "tables": 1,
+      "status": "passed"
+    },
+    {
+      "page": "Finalized Metrics",
+      "charts": 2,
+      "metrics": 3,
+      "tables": 1,
+      "status": "passed"
+    },
+    {
+      "page": "Data Quality",
+      "charts": 3,
+      "metrics": 4,
+      "tables": 1,
+      "status": "passed"
+    },
+    {
+      "page": "Operations",
+      "charts": 2,
+      "metrics": 4,
+      "tables": 1,
+      "status": "passed"
+    },
+    {
+      "page": "SQL Studio",
+      "charts": 0,
+      "metrics": 0,
+      "tables": 6,
+      "status": "passed"
+    },
+    {
+      "page": "Client Reports",
+      "charts": 0,
+      "metrics": 4,
+      "tables": 1,
+      "status": "passed"
+    }
+  ],
+  "checked_at": "2026-11-25T18:43:28.086031+00:00"
+}

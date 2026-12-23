@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "test": "Streamlit AppTest against live API and native Spark SQL",
+  "metrics": [
+    [
+      "Events ingested",
+      "197,423"
+    ],
+    [
+      "Cleaned events",
+      "190,644"
+    ],
+    [
+      "Quarantined",
+      "4,000"
+    ],
+    [
+      "Finalized windows",
+      "1,480"
+    ],
+    [
+      "Commit latency \u00b7 p95",
+      "32262.29s"
+    ],
+    [
+      "Kafka offset lag",
+      "0"
+    ],
+    [
+      "Quarantine share",
+      "2.03%"
+    ]
+  ],
+  "charts": 9
+}

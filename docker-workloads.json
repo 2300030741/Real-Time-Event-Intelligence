@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-11-25T14:35:18.565038+00:00",
+  "running_containers": [
+    "event-intelligence-dashboard-1",
+    "event-intelligence-pipeline-1",
+    "event-intelligence-spark-worker-1",
+    "event-intelligence-api-1",
+    "event-intelligence-spark-master-1",
+    "event-intelligence-kafka-1",
+    "event-intelligence-kafka-3-1",
+    "event-intelligence-kafka-2-1"
+  ],
+  "only_project_containers_running": true,
+  "unrelated_container_stopped": "kr-minio-minio-1",
+  "separate_build_worker": "buildx_buildkit_default already stopped",
+  "images_and_volumes": "preserved; these are stored artifacts, not running workloads"
+}

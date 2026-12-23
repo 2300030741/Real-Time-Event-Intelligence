@@ -1,0 +1,6 @@
+{
+  "unique_tests": 60,
+  "passed": 60,
+  "failed": 0,
+  "note": "Latest result per test. Spark recovery cases are retained from the initial run; the failed SQL regression was fixed and passed on the targeted rerun."
+}

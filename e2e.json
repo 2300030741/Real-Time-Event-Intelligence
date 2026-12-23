@@ -1,0 +1,26 @@
+{
+  "run": "verify-69d4ba33ef54",
+  "records": [
+    "{\"event_id\": \"verify-69d4ba33ef54-0\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-1\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-2\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-3\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-4\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-5\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-6\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-7\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": 10.0}",
+    "{\"event_id\": \"verify-69d4ba33ef54-0\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:28+00:00\", \"value\": 999}",
+    "{\"event_id\": \"verify-69d4ba33ef54-invalid\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:17:27+00:00\", \"value\": -1}",
+    "{\"run\":\"verify-69d4ba33ef54\",\"broken\":"
+  ],
+  "replay_record": "{\"event_id\": \"verify-69d4ba33ef54-advance\", \"user_id\": \"test-user\", \"event_type\": \"purchase\", \"event_ts\": \"2026-11-25T14:28:01+00:00\", \"value\": 10.0}",
+  "initial_checks": "passed",
+  "unique_silver": 10,
+  "quarantined": 2,
+  "dlq_unique": 2,
+  "time_to_observe_first_8_seconds": 73.204,
+  "metric_note": "Includes delivery and API polling; not a throughput benchmark.",
+  "tested_at": "2026-11-25T14:36:20.687178+00:00",
+  "restart_and_replay_checks": "passed",
+  "silver_after_replay": 10
+}

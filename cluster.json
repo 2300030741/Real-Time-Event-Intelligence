@@ -1,0 +1,53 @@
+{
+  "evidence_kind": "live_cluster_metadata",
+  "brokers": 3,
+  "topics": {
+    "events.raw": {
+      "partitions": 32,
+      "replicas": [
+        3
+      ],
+      "in_sync_replicas": [
+        3
+      ]
+    },
+    "events.dlq": {
+      "partitions": 32,
+      "replicas": [
+        3
+      ],
+      "in_sync_replicas": [
+        3
+      ]
+    },
+    "events.dlq.commits": {
+      "partitions": 1,
+      "replicas": [
+        3
+      ],
+      "in_sync_replicas": [
+        3
+      ]
+    }
+  },
+  "spark_master": "spark://spark-master:7077",
+  "workers": 1,
+  "cores": 2,
+  "applications": [
+    {
+      "id": "app-20261125143730-0001",
+      "starttime": 1795617450237,
+      "name": "event-intelligence",
+      "cores": 2,
+      "user": "root",
+      "memoryperexecutor": 512,
+      "memoryperslave": 512,
+      "resourcesperexecutor": [],
+      "resourcesperslave": [],
+      "submitdate": "Wed Nov 25 14:37:30 UTC 2026",
+      "state": "RUNNING",
+      "duration": 494701
+    }
+  ],
+  "measured_at": 1795617944.9649587
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "quarantined": 4002,
+  "committed_dlq_records": 4002,
+  "distinct_source_keys": 4002,
+  "read_isolation": "read_committed",
+  "after_commit_fault_was_injected": true
+}

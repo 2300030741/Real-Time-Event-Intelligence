@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "evidence_kind": "physical_kafka_spark_delta_reconciliation",
+  "run": "visual-demo",
+  "expected_unique_valid_ids": 96500,
+  "observed_unique_valid_ids": 96500,
+  "table_rows": {
+    "bronze": 197423,
+    "silver": 190644,
+    "quarantine": 4000,
+    "gold": 1480
+  },
+  "recorded_at": "2026-11-25T14:26:17.337807+00:00",
+  "note": "Lake includes an earlier partial dataset and source repairs. Counts are not a single clean benchmark run."
+}

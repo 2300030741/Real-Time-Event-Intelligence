@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites><testsuite name="Spark recovery and event-time tests (SQL regression rerun separately)" errors="0" failures="0" skipped="0" tests="2" time="290.82099999999997" timestamp="2026-11-25T14:23:55.539546+00:00" hostname="1ab8ca44fcd5"><testcase classname="tests.test_spark" name="test_partial_commit_replay_bounded_dedup_and_late_preservation" time="217.176" /><testcase classname="tests.test_spark" name="test_real_watermark_finalization_and_late_exclusion" time="73.645" /></testsuite></testsuites>

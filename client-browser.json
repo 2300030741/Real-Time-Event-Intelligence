@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "pages": [
+    {
+      "page": "overview",
+      "status": "passed"
+    },
+    {
+      "page": "audience",
+      "status": "passed"
+    },
+    {
+      "page": "events",
+      "status": "passed"
+    },
+    {
+      "page": "finalized",
+      "status": "passed"
+    },
+    {
+      "page": "quality",
+      "status": "passed"
+    },
+    {
+      "page": "operations",
+      "status": "passed"
+    },
+    {
+      "page": "sql",
+      "status": "passed"
+    },
+    {
+      "page": "reports",
+      "status": "passed"
+    }
+  ],
+  "report_download": true,
+  "mobile_render": true
+}

@@ -1,0 +1,1537 @@
+{
+  "evidence_kind": "simulation",
+  "parameters": {
+    "rho": 9000,
+    "fixed_batch_seconds": 0.5,
+    "coordination_penalty": 0.02,
+    "cores_per_executor": 2,
+    "partitions": 32,
+    "max_offsets": 1000000,
+    "trigger_seconds": 5,
+    "watermark_minutes": 10,
+    "window_minutes": 1,
+    "latency_run_seconds": 300,
+    "throughput_run_seconds": 1200,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "latency": [
+    {
+      "offered_events_per_second": 10000,
+      "runs": [
+        {
+          "p50_seconds": 3.2991266666666377,
+          "p95_seconds": 5.595508749999993,
+          "p99_seconds": 5.795484999999985,
+          "backlog": 48706,
+          "completed": 2950648,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.2990949999999657,
+          "p95_seconds": 5.595722499999994,
+          "p99_seconds": 5.795722499999997,
+          "backlog": 49515,
+          "completed": 2951364,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.3916849999999954,
+          "p95_seconds": 5.595667083333296,
+          "p99_seconds": 5.795667083333285,
+          "backlog": 49319,
+          "completed": 2950868,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.3931574999999725,
+          "p95_seconds": 5.596332083333323,
+          "p99_seconds": 5.796142083333308,
+          "backlog": 48812,
+          "completed": 2952380,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.2990870833332906,
+          "p95_seconds": 5.595682916666647,
+          "p99_seconds": 5.795682916666635,
+          "backlog": 49045,
+          "completed": 2951171,
+          "stable": true,
+          "timeline": []
+        }
+      ]
+    },
+    {
+      "offered_events_per_second": 25000,
+      "runs": [
+        {
+          "p50_seconds": 3.8939770833333114,
+          "p95_seconds": 6.189535833333309,
+          "p99_seconds": 6.389535833333298,
+          "backlog": 122380,
+          "completed": 7377013,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.8959641666666585,
+          "p95_seconds": 6.189860416666647,
+          "p99_seconds": 6.389860416666636,
+          "backlog": 123093,
+          "completed": 7378177,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.9837645833333113,
+          "p95_seconds": 6.1889183333333335,
+          "p99_seconds": 6.388918333333322,
+          "backlog": 122864,
+          "completed": 7377117,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.896019583333299,
+          "p95_seconds": 6.190153333333313,
+          "p99_seconds": 6.390153333333302,
+          "backlog": 122305,
+          "completed": 7380179,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 3.8964787499999716,
+          "p95_seconds": 6.189789166666657,
+          "p99_seconds": 6.389789166666645,
+          "backlog": 122407,
+          "completed": 7377879,
+          "stable": true,
+          "timeline": []
+        }
+      ]
+    },
+    {
+      "offered_events_per_second": 50000,
+      "runs": [
+        {
+          "p50_seconds": 4.8865449999999555,
+          "p95_seconds": 7.179522916666656,
+          "p99_seconds": 7.379522916666659,
+          "backlog": 244952,
+          "completed": 14755015,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 4.970687916666691,
+          "p95_seconds": 7.179142916666649,
+          "p99_seconds": 7.379142916666652,
+          "backlog": 246059,
+          "completed": 14755800,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 4.890994166666644,
+          "p95_seconds": 7.178295833333323,
+          "p99_seconds": 7.378295833333311,
+          "backlog": 245169,
+          "completed": 14754413,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 4.887186250000013,
+          "p95_seconds": 7.180536249999989,
+          "p99_seconds": 7.380536249999977,
+          "backlog": 244729,
+          "completed": 14758705,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 4.88717833333331,
+          "p95_seconds": 7.17887374999998,
+          "p99_seconds": 7.378873749999968,
+          "backlog": 244971,
+          "completed": 14755007,
+          "stable": true,
+          "timeline": []
+        }
+      ]
+    },
+    {
+      "offered_events_per_second": 75000,
+      "runs": [
+        {
+          "p50_seconds": 5.876437083333315,
+          "p95_seconds": 8.16917749999999,
+          "p99_seconds": 8.369177499999978,
+          "backlog": 368053,
+          "completed": 22131654,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 5.959748750000017,
+          "p95_seconds": 8.16833833333331,
+          "p99_seconds": 8.368338333333298,
+          "backlog": 368045,
+          "completed": 22133645,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 5.885137499999985,
+          "p95_seconds": 8.166921250000001,
+          "p99_seconds": 8.36692124999999,
+          "backlog": 367217,
+          "completed": 22132150,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 5.878637916666634,
+          "p95_seconds": 8.169090416666648,
+          "p99_seconds": 8.369090416666651,
+          "backlog": 367390,
+          "completed": 22136341,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 5.879326666666657,
+          "p95_seconds": 8.168322499999988,
+          "p99_seconds": 8.368322499999977,
+          "backlog": 367332,
+          "completed": 22132653,
+          "stable": true,
+          "timeline": []
+        }
+      ]
+    },
+    {
+      "offered_events_per_second": 100000,
+      "runs": [
+        {
+          "p50_seconds": 6.870271666666653,
+          "p95_seconds": 9.15885583333332,
+          "p99_seconds": 9.358855833333337,
+          "backlog": 490615,
+          "completed": 29509949,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 6.8712137499999955,
+          "p95_seconds": 9.158341250000007,
+          "p99_seconds": 9.358341249999995,
+          "backlog": 491542,
+          "completed": 29510933,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 6.875781666666654,
+          "p95_seconds": 9.156924166666663,
+          "p99_seconds": 9.356924166666666,
+          "backlog": 489819,
+          "completed": 29509458,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 6.869218750000016,
+          "p95_seconds": 9.15830166666666,
+          "p99_seconds": 9.358301666666648,
+          "backlog": 489491,
+          "completed": 29515213,
+          "stable": true,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 6.868205416666626,
+          "p95_seconds": 9.157525833333324,
+          "p99_seconds": 9.357525833333312,
+          "backlog": 489606,
+          "completed": 29510702,
+          "stable": true,
+          "timeline": []
+        }
+      ]
+    },
+    {
+      "offered_events_per_second": 125000,
+      "runs": [
+        {
+          "p50_seconds": 18.651996666666577,
+          "p95_seconds": 25.26866333333328,
+          "p99_seconds": 26.918663333333313,
+          "backlog": 3001661,
+          "completed": 34499072,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 18.67745999999994,
+          "p95_seconds": 25.310793333333265,
+          "p99_seconds": 26.944126666666648,
+          "backlog": 2987287,
+          "completed": 34514836,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 18.661156250000005,
+          "p95_seconds": 25.311156249999954,
+          "p99_seconds": 26.994489583333262,
+          "backlog": 2999101,
+          "completed": 34500040,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 18.67487458333335,
+          "p95_seconds": 25.308207916666618,
+          "p99_seconds": 26.94154125,
+          "backlog": 2977127,
+          "completed": 34527455,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 18.669096666666547,
+          "p95_seconds": 25.25242999999989,
+          "p99_seconds": 26.919096666666633,
+          "backlog": 2999339,
+          "completed": 34501336,
+          "stable": false,
+          "timeline": []
+        }
+      ]
+    },
+    {
+      "offered_events_per_second": 150000,
+      "runs": [
+        {
+          "p50_seconds": 47.4769233333333,
+          "p95_seconds": 67.87692333333334,
+          "p99_seconds": 70.77692333333334,
+          "backlog": 10276803,
+          "completed": 34723668,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 47.575409166666645,
+          "p95_seconds": 67.89207583333334,
+          "p99_seconds": 70.79207583333334,
+          "backlog": 10277845,
+          "completed": 34725490,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 47.512439583333276,
+          "p95_seconds": 67.89577291666663,
+          "p99_seconds": 70.79577291666664,
+          "backlog": 10273492,
+          "completed": 34725842,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 47.56618416666666,
+          "p95_seconds": 67.89951749999997,
+          "p99_seconds": 70.79951749999998,
+          "backlog": 10278394,
+          "completed": 34726775,
+          "stable": false,
+          "timeline": []
+        },
+        {
+          "p50_seconds": 47.551538333333326,
+          "p95_seconds": 67.86820499999999,
+          "p99_seconds": 70.78487166666667,
+          "backlog": 10275291,
+          "completed": 34724787,
+          "stable": false,
+          "timeline": []
+        }
+      ]
+    }
+  ],
+  "scalability": [
+    {
+      "executors": 1,
+      "events_per_second_mean": 16787.3291015625,
+      "sample_stddev": 234.86138420369835,
+      "assumed_cost_per_million_usd": 0.002812968158098894
+    },
+    {
+      "executors": 2,
+      "events_per_second_mean": 32795.5078125,
+      "sample_stddev": 449.2927357657594,
+      "assumed_cost_per_million_usd": 0.002879798202375966
+    },
+    {
+      "executors": 4,
+      "events_per_second_mean": 63360.3515625,
+      "sample_stddev": 709.4072074132533,
+      "assumed_cost_per_million_usd": 0.002981184356317292
+    },
+    {
+      "executors": 8,
+      "events_per_second_mean": 118293.75,
+      "sample_stddev": 176.48297434703156,
+      "assumed_cost_per_million_usd": 0.003193556530059938
+    },
+    {
+      "executors": 16,
+      "events_per_second_mean": 199968.75,
+      "sample_stddev": 0.0,
+      "assumed_cost_per_million_usd": 0.0037783681478008716
+    }
+  ],
+  "validation_cost": [
+    {
+      "cost": 0,
+      "throughput": 132442.3828125,
+      "latency_at_50k": {
+        "p50_seconds": 4.627430434782582,
+        "p95_seconds": 6.921324275362309,
+        "p99_seconds": 7.121324275362312,
+        "backlog": 244952,
+        "completed": 14755015,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "cost": 0.1,
+      "throughput": 124057.6171875,
+      "latency_at_50k": {
+        "p50_seconds": 4.800173478260831,
+        "p95_seconds": 7.093456702898536,
+        "p99_seconds": 7.293456702898538,
+        "backlog": 244952,
+        "completed": 14755015,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "cost": 0.15,
+      "throughput": 118599.609375,
+      "latency_at_50k": {
+        "p50_seconds": 4.8865449999999555,
+        "p95_seconds": 7.179522916666656,
+        "p99_seconds": 7.379522916666659,
+        "backlog": 244952,
+        "completed": 14755015,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "cost": 0.2,
+      "throughput": 111454.1015625,
+      "latency_at_50k": {
+        "p50_seconds": 4.97291652173908,
+        "p95_seconds": 7.265589130434776,
+        "p99_seconds": 7.465589130434779,
+        "backlog": 244952,
+        "completed": 14755015,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "cost": 0.3,
+      "throughput": 102014.6484375,
+      "latency_at_50k": {
+        "p50_seconds": 5.145659565217386,
+        "p95_seconds": 7.4377215579710025,
+        "p99_seconds": 7.637721557971005,
+        "backlog": 244952,
+        "completed": 14755015,
+        "stable": true,
+        "timeline": []
+      }
+    }
+  ],
+  "trigger_sensitivity": [
+    {
+      "trigger_seconds": 1,
+      "result": {
+        "p50_seconds": 1.2997045833333232,
+        "p95_seconds": 1.795888749999989,
+        "p99_seconds": 1.7978520833333107,
+        "backlog": 44621,
+        "completed": 14955346,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "trigger_seconds": 2,
+      "result": {
+        "p50_seconds": 2.1979129166666524,
+        "p95_seconds": 3.097912916666658,
+        "p99_seconds": 3.193899166666654,
+        "backlog": 94796,
+        "completed": 14905171,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "trigger_seconds": 5,
+      "result": {
+        "p50_seconds": 4.8865449999999555,
+        "p95_seconds": 7.179522916666656,
+        "p99_seconds": 7.379522916666659,
+        "backlog": 244952,
+        "completed": 14755015,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "trigger_seconds": 10,
+      "result": {
+        "p50_seconds": 9.36667749999998,
+        "p95_seconds": 13.869400833333316,
+        "p99_seconds": 14.26940083333335,
+        "backlog": 495352,
+        "completed": 14504615,
+        "stable": true,
+        "timeline": []
+      }
+    },
+    {
+      "trigger_seconds": 20,
+      "result": {
+        "p50_seconds": 18.416666666666657,
+        "p95_seconds": 27.416666666666657,
+        "p99_seconds": 28.21666666666664,
+        "backlog": 997655,
+        "completed": 14002312,
+        "stable": true,
+        "timeline": []
+      }
+    }
+  ],
+  "skew_sensitivity": [
+    {
+      "skew": 0,
+      "throughput": 118599.609375
+    },
+    {
+      "skew": 0.2,
+      "throughput": 94552.734375
+    },
+    {
+      "skew": 0.4,
+      "throughput": 71085.9375
+    },
+    {
+      "skew": 0.6,
+      "throughput": 47302.734375
+    },
+    {
+      "skew": 0.8,
+      "throughput": 23282.2265625
+    }
+  ],
+  "watermark_sensitivity": [
+    {
+      "delay_seconds": 60,
+      "quality": {
+        "records": 1000000,
+        "malformed": 19879,
+        "duplicates": 14951,
+        "late_injected": 10049,
+        "proposed": {
+          "quarantined": 19879,
+          "malformed_in_silver": 0,
+          "silent_loss": 0,
+          "duplicate_rows": 0,
+          "silver_rows": 965170,
+          "late_excluded_gold": 9757
+        },
+        "naive_baseline": {
+          "quarantined": 0,
+          "malformed_in_silver": 11917,
+          "silent_loss": 7962,
+          "duplicate_rows": 14951,
+          "silver_rows": 992038
+        }
+      }
+    },
+    {
+      "delay_seconds": 300,
+      "quality": {
+        "records": 1000000,
+        "malformed": 19879,
+        "duplicates": 14951,
+        "late_injected": 10049,
+        "proposed": {
+          "quarantined": 19879,
+          "malformed_in_silver": 0,
+          "silent_loss": 0,
+          "duplicate_rows": 0,
+          "silver_rows": 965170,
+          "late_excluded_gold": 7718
+        },
+        "naive_baseline": {
+          "quarantined": 0,
+          "malformed_in_silver": 11917,
+          "silent_loss": 7962,
+          "duplicate_rows": 14951,
+          "silver_rows": 992038
+        }
+      }
+    },
+    {
+      "delay_seconds": 600,
+      "quality": {
+        "records": 1000000,
+        "malformed": 19879,
+        "duplicates": 14951,
+        "late_injected": 10049,
+        "proposed": {
+          "quarantined": 19879,
+          "malformed_in_silver": 0,
+          "silent_loss": 0,
+          "duplicate_rows": 0,
+          "silver_rows": 965170,
+          "late_excluded_gold": 5174
+        },
+        "naive_baseline": {
+          "quarantined": 0,
+          "malformed_in_silver": 11917,
+          "silent_loss": 7962,
+          "duplicate_rows": 14951,
+          "silver_rows": 992038
+        }
+      }
+    },
+    {
+      "delay_seconds": 1200,
+      "quality": {
+        "records": 1000000,
+        "malformed": 19879,
+        "duplicates": 14951,
+        "late_injected": 10049,
+        "proposed": {
+          "quarantined": 19879,
+          "malformed_in_silver": 0,
+          "silent_loss": 0,
+          "duplicate_rows": 0,
+          "silver_rows": 965170,
+          "late_excluded_gold": 0
+        },
+        "naive_baseline": {
+          "quarantined": 0,
+          "malformed_in_silver": 11917,
+          "silent_loss": 7962,
+          "duplicate_rows": 14951,
+          "silver_rows": 992038
+        }
+      }
+    },
+    {
+      "delay_seconds": 2400,
+      "quality": {
+        "records": 1000000,
+        "malformed": 19879,
+        "duplicates": 14951,
+        "late_injected": 10049,
+        "proposed": {
+          "quarantined": 19879,
+          "malformed_in_silver": 0,
+          "silent_loss": 0,
+          "duplicate_rows": 0,
+          "silver_rows": 965170,
+          "late_excluded_gold": 0
+        },
+        "naive_baseline": {
+          "quarantined": 0,
+          "malformed_in_silver": 11917,
+          "silent_loss": 7962,
+          "duplicate_rows": 14951,
+          "silver_rows": 992038
+        }
+      }
+    }
+  ],
+  "quality": [
+    {
+      "records": 1000000,
+      "malformed": 19879,
+      "duplicates": 14951,
+      "late_injected": 10049,
+      "proposed": {
+        "quarantined": 19879,
+        "malformed_in_silver": 0,
+        "silent_loss": 0,
+        "duplicate_rows": 0,
+        "silver_rows": 965170,
+        "late_excluded_gold": 5174
+      },
+      "naive_baseline": {
+        "quarantined": 0,
+        "malformed_in_silver": 11917,
+        "silent_loss": 7962,
+        "duplicate_rows": 14951,
+        "silver_rows": 992038
+      }
+    },
+    {
+      "records": 1000000,
+      "malformed": 20203,
+      "duplicates": 14945,
+      "late_injected": 9881,
+      "proposed": {
+        "quarantined": 20203,
+        "malformed_in_silver": 0,
+        "silent_loss": 0,
+        "duplicate_rows": 0,
+        "silver_rows": 964852,
+        "late_excluded_gold": 5086
+      },
+      "naive_baseline": {
+        "quarantined": 0,
+        "malformed_in_silver": 12064,
+        "silent_loss": 8139,
+        "duplicate_rows": 14945,
+        "silver_rows": 991861
+      }
+    },
+    {
+      "records": 1000000,
+      "malformed": 20113,
+      "duplicates": 15044,
+      "late_injected": 10059,
+      "proposed": {
+        "quarantined": 20113,
+        "malformed_in_silver": 0,
+        "silent_loss": 0,
+        "duplicate_rows": 0,
+        "silver_rows": 964843,
+        "late_excluded_gold": 5188
+      },
+      "naive_baseline": {
+        "quarantined": 0,
+        "malformed_in_silver": 12158,
+        "silent_loss": 7955,
+        "duplicate_rows": 15044,
+        "silver_rows": 992045
+      }
+    }
+  ],
+  "crash_injection": {
+    "before_write": {
+      "injections": 100,
+      "atomic_batch_id_sink": {
+        "lost": 0,
+        "duplicated": 0
+      },
+      "plain_append_sink": {
+        "lost": 0,
+        "duplicated": 0
+      }
+    },
+    "during_write": {
+      "injections": 100,
+      "atomic_batch_id_sink": {
+        "lost": 0,
+        "duplicated": 0
+      },
+      "plain_append_sink": {
+        "lost": 0,
+        "duplicated": 100634
+      }
+    },
+    "after_commit": {
+      "injections": 100,
+      "atomic_batch_id_sink": {
+        "lost": 0,
+        "duplicated": 0
+      },
+      "plain_append_sink": {
+        "lost": 0,
+        "duplicated": 200000
+      }
+    }
+  },
+  "fault_impact": {
+    "executor_loss": {
+      "p50_seconds": 5.855641249999991,
+      "p95_seconds": 9.638278095238093,
+      "p99_seconds": 16.063445714285706,
+      "backlog": 343348,
+      "completed": 20656487,
+      "stable": true,
+      "timeline": [
+        {
+          "commit_time": 0.5554404166666667,
+          "mean_latency": 0.5554404166666667
+        },
+        {
+          "commit_time": 8.2745225,
+          "mean_latency": 5.72366164616539
+        },
+        {
+          "commit_time": 13.262449583333334,
+          "mean_latency": 5.715512995199522
+        },
+        {
+          "commit_time": 18.263367916666667,
+          "mean_latency": 5.7140536212937025
+        },
+        {
+          "commit_time": 23.266320833333335,
+          "mean_latency": 5.7157925444056525
+        },
+        {
+          "commit_time": 28.269614166666667,
+          "mean_latency": 5.7220801088240725
+        },
+        {
+          "commit_time": 33.27609,
+          "mean_latency": 5.72893118130176
+        },
+        {
+          "commit_time": 38.27525875,
+          "mean_latency": 5.72314655205329
+        },
+        {
+          "commit_time": 43.27027916666667,
+          "mean_latency": 5.722659071219005
+        },
+        {
+          "commit_time": 48.27288375,
+          "mean_latency": 5.722997237447853
+        },
+        {
+          "commit_time": 53.27382583333333,
+          "mean_latency": 5.726423599174794
+        },
+        {
+          "commit_time": 58.27551208333333,
+          "mean_latency": 5.7244411773488615
+        },
+        {
+          "commit_time": 63.27277291666667,
+          "mean_latency": 5.723665292003928
+        },
+        {
+          "commit_time": 68.26634458333334,
+          "mean_latency": 5.716373058033775
+        },
+        {
+          "commit_time": 73.265355,
+          "mean_latency": 5.714722320530875
+        },
+        {
+          "commit_time": 78.26394583333334,
+          "mean_latency": 5.712814449608077
+        },
+        {
+          "commit_time": 83.27251958333333,
+          "mean_latency": 5.721109155964845
+        },
+        {
+          "commit_time": 88.26898083333333,
+          "mean_latency": 5.7155911385087865
+        },
+        {
+          "commit_time": 93.275615,
+          "mean_latency": 5.725461265302159
+        },
+        {
+          "commit_time": 98.27099958333334,
+          "mean_latency": 5.720588607991849
+        },
+        {
+          "commit_time": 103.26187166666666,
+          "mean_latency": 5.709661088453696
+        },
+        {
+          "commit_time": 108.27578125,
+          "mean_latency": 5.727375688502662
+        },
+        {
+          "commit_time": 113.26931333333333,
+          "mean_latency": 5.721217234902185
+        },
+        {
+          "commit_time": 118.27191,
+          "mean_latency": 5.717945540475701
+        },
+        {
+          "commit_time": 133.4634457142857,
+          "mean_latency": 12.916638099336453
+        },
+        {
+          "commit_time": 138.6382780952381,
+          "mean_latency": 8.884463830647194
+        },
+        {
+          "commit_time": 142.43445238095237,
+          "mean_latency": 6.388512889195251
+        },
+        {
+          "commit_time": 145.33835952380952,
+          "mean_latency": 4.787730419008891
+        },
+        {
+          "commit_time": 147.66898238095237,
+          "mean_latency": 3.770680085714835
+        },
+        {
+          "commit_time": 149.6267257142857,
+          "mean_latency": 3.126577376721532
+        },
+        {
+          "commit_time": 151.83329333333333,
+          "mean_latency": 2.982384868579381
+        },
+        {
+          "commit_time": 158.27291541666668,
+          "mean_latency": 5.721694762472535
+        },
+        {
+          "commit_time": 163.27677875,
+          "mean_latency": 5.7262548740880215
+        },
+        {
+          "commit_time": 168.27516375,
+          "mean_latency": 5.725317652329767
+        },
+        {
+          "commit_time": 173.27582875,
+          "mean_latency": 5.726926342625841
+        },
+        {
+          "commit_time": 178.27393666666666,
+          "mean_latency": 5.724137869890464
+        },
+        {
+          "commit_time": 183.2707225,
+          "mean_latency": 5.721062799326251
+        },
+        {
+          "commit_time": 188.274095,
+          "mean_latency": 5.728318885026745
+        },
+        {
+          "commit_time": 193.26773791666668,
+          "mean_latency": 5.717488638186992
+        },
+        {
+          "commit_time": 198.26951125,
+          "mean_latency": 5.7181973373616675
+        },
+        {
+          "commit_time": 203.27379416666668,
+          "mean_latency": 5.721017704942907
+        },
+        {
+          "commit_time": 208.26620208333333,
+          "mean_latency": 5.716027362728874
+        },
+        {
+          "commit_time": 213.27612958333333,
+          "mean_latency": 5.727347968762312
+        },
+        {
+          "commit_time": 218.26897291666666,
+          "mean_latency": 5.717489777987816
+        },
+        {
+          "commit_time": 223.2741425,
+          "mean_latency": 5.724436149298835
+        },
+        {
+          "commit_time": 228.26684333333333,
+          "mean_latency": 5.714232144650184
+        },
+        {
+          "commit_time": 233.27757041666666,
+          "mean_latency": 5.725921426069504
+        },
+        {
+          "commit_time": 238.26832375,
+          "mean_latency": 5.716302633731836
+        },
+        {
+          "commit_time": 243.27040583333334,
+          "mean_latency": 5.721672314447559
+        },
+        {
+          "commit_time": 248.25564125,
+          "mean_latency": 5.706247861679451
+        },
+        {
+          "commit_time": 253.27125291666667,
+          "mean_latency": 5.721370755965279
+        },
+        {
+          "commit_time": 258.27294708333335,
+          "mean_latency": 5.724134035001637
+        },
+        {
+          "commit_time": 263.2705325,
+          "mean_latency": 5.720871108191738
+        },
+        {
+          "commit_time": 268.27953375,
+          "mean_latency": 5.73086514086124
+        },
+        {
+          "commit_time": 273.27517958333334,
+          "mean_latency": 5.722855942415799
+        },
+        {
+          "commit_time": 278.2647929166667,
+          "mean_latency": 5.712070553343208
+        },
+        {
+          "commit_time": 283.2710945833333,
+          "mean_latency": 5.725040354160618
+        },
+        {
+          "commit_time": 288.2684345833333,
+          "mean_latency": 5.720998374272317
+        },
+        {
+          "commit_time": 293.27593958333335,
+          "mean_latency": 5.724711703283722
+        },
+        {
+          "commit_time": 298.2734458333333,
+          "mean_latency": 5.725794761486756
+        }
+      ]
+    },
+    "driver_restart": {
+      "p50_seconds": 6.3705324999999675,
+      "p95_seconds": 29.533333333333303,
+      "p99_seconds": 36.01666666666665,
+      "backlog": 343348,
+      "completed": 20656487,
+      "stable": true,
+      "timeline": [
+        {
+          "commit_time": 0.5554404166666667,
+          "mean_latency": 0.5554404166666667
+        },
+        {
+          "commit_time": 8.2745225,
+          "mean_latency": 5.72366164616539
+        },
+        {
+          "commit_time": 13.262449583333334,
+          "mean_latency": 5.715512995199522
+        },
+        {
+          "commit_time": 18.263367916666667,
+          "mean_latency": 5.7140536212937025
+        },
+        {
+          "commit_time": 23.266320833333335,
+          "mean_latency": 5.7157925444056525
+        },
+        {
+          "commit_time": 28.269614166666667,
+          "mean_latency": 5.7220801088240725
+        },
+        {
+          "commit_time": 33.27609,
+          "mean_latency": 5.72893118130176
+        },
+        {
+          "commit_time": 38.27525875,
+          "mean_latency": 5.72314655205329
+        },
+        {
+          "commit_time": 43.27027916666667,
+          "mean_latency": 5.722659071219005
+        },
+        {
+          "commit_time": 48.27288375,
+          "mean_latency": 5.722997237447853
+        },
+        {
+          "commit_time": 53.27382583333333,
+          "mean_latency": 5.726423599174794
+        },
+        {
+          "commit_time": 58.27551208333333,
+          "mean_latency": 5.7244411773488615
+        },
+        {
+          "commit_time": 63.27277291666667,
+          "mean_latency": 5.723665292003928
+        },
+        {
+          "commit_time": 68.26634458333334,
+          "mean_latency": 5.716373058033775
+        },
+        {
+          "commit_time": 73.265355,
+          "mean_latency": 5.714722320530875
+        },
+        {
+          "commit_time": 78.26394583333334,
+          "mean_latency": 5.712814449608077
+        },
+        {
+          "commit_time": 83.27251958333333,
+          "mean_latency": 5.721109155964845
+        },
+        {
+          "commit_time": 88.26898083333333,
+          "mean_latency": 5.7155911385087865
+        },
+        {
+          "commit_time": 93.275615,
+          "mean_latency": 5.725461265302159
+        },
+        {
+          "commit_time": 98.27099958333334,
+          "mean_latency": 5.720588607991849
+        },
+        {
+          "commit_time": 103.26187166666666,
+          "mean_latency": 5.709661088453696
+        },
+        {
+          "commit_time": 108.27578125,
+          "mean_latency": 5.727375688502662
+        },
+        {
+          "commit_time": 113.26931333333333,
+          "mean_latency": 5.721217234902185
+        },
+        {
+          "commit_time": 118.27191,
+          "mean_latency": 5.717945540475701
+        },
+        {
+          "commit_time": 153.41666666666666,
+          "mean_latency": 31.22102526666665
+        },
+        {
+          "commit_time": 161.83333333333331,
+          "mean_latency": 25.334338433333308
+        },
+        {
+          "commit_time": 170.24999999999997,
+          "mean_latency": 19.459372599999973
+        },
+        {
+          "commit_time": 177.59390291666665,
+          "mean_latency": 13.507885910166875
+        },
+        {
+          "commit_time": 182.1401745833333,
+          "mean_latency": 8.242700468273465
+        },
+        {
+          "commit_time": 185.19658499999997,
+          "mean_latency": 5.344663906213668
+        },
+        {
+          "commit_time": 187.35800041666664,
+          "mean_latency": 3.706625948561247
+        },
+        {
+          "commit_time": 189.07318499999997,
+          "mean_latency": 2.82555475315474
+        },
+        {
+          "commit_time": 190.5133445833333,
+          "mean_latency": 2.3127618808399557
+        },
+        {
+          "commit_time": 191.84596416666662,
+          "mean_latency": 2.0464795080565077
+        },
+        {
+          "commit_time": 193.06538333333327,
+          "mean_latency": 1.8656177238079836
+        },
+        {
+          "commit_time": 194.2282616666666,
+          "mean_latency": 1.7780180322138235
+        },
+        {
+          "commit_time": 195.39501124999995,
+          "mean_latency": 1.7448432396462286
+        },
+        {
+          "commit_time": 196.50297958333329,
+          "mean_latency": 1.7038793697804848
+        },
+        {
+          "commit_time": 197.66676041666662,
+          "mean_latency": 1.7167663799803035
+        },
+        {
+          "commit_time": 198.77924916666663,
+          "mean_latency": 1.6796188333203597
+        },
+        {
+          "commit_time": 201.83291333333332,
+          "mean_latency": 2.983146750609754
+        },
+        {
+          "commit_time": 208.26620208333333,
+          "mean_latency": 5.716027362728874
+        },
+        {
+          "commit_time": 213.27612958333333,
+          "mean_latency": 5.727347968762312
+        },
+        {
+          "commit_time": 218.26897291666666,
+          "mean_latency": 5.717489777987816
+        },
+        {
+          "commit_time": 223.2741425,
+          "mean_latency": 5.724436149298835
+        },
+        {
+          "commit_time": 228.26684333333333,
+          "mean_latency": 5.714232144650184
+        },
+        {
+          "commit_time": 233.27757041666666,
+          "mean_latency": 5.725921426069504
+        },
+        {
+          "commit_time": 238.26832375,
+          "mean_latency": 5.716302633731836
+        },
+        {
+          "commit_time": 243.27040583333334,
+          "mean_latency": 5.721672314447559
+        },
+        {
+          "commit_time": 248.25564125,
+          "mean_latency": 5.706247861679451
+        },
+        {
+          "commit_time": 253.27125291666667,
+          "mean_latency": 5.721370755965279
+        },
+        {
+          "commit_time": 258.27294708333335,
+          "mean_latency": 5.724134035001637
+        },
+        {
+          "commit_time": 263.2705325,
+          "mean_latency": 5.720871108191738
+        },
+        {
+          "commit_time": 268.27953375,
+          "mean_latency": 5.73086514086124
+        },
+        {
+          "commit_time": 273.27517958333334,
+          "mean_latency": 5.722855942415799
+        },
+        {
+          "commit_time": 278.2647929166667,
+          "mean_latency": 5.712070553343208
+        },
+        {
+          "commit_time": 283.2710945833333,
+          "mean_latency": 5.725040354160618
+        },
+        {
+          "commit_time": 288.2684345833333,
+          "mean_latency": 5.720998374272317
+        },
+        {
+          "commit_time": 293.27593958333335,
+          "mean_latency": 5.724711703283722
+        },
+        {
+          "commit_time": 298.2734458333333,
+          "mean_latency": 5.725794761486756
+        }
+      ]
+    },
+    "broker_restart": {
+      "p50_seconds": 5.964792916666681,
+      "p95_seconds": 15.66205041666666,
+      "p99_seconds": 23.01666666666665,
+      "backlog": 343348,
+      "completed": 20656487,
+      "stable": true,
+      "timeline": [
+        {
+          "commit_time": 0.5554404166666667,
+          "mean_latency": 0.5554404166666667
+        },
+        {
+          "commit_time": 8.2745225,
+          "mean_latency": 5.72366164616539
+        },
+        {
+          "commit_time": 13.262449583333334,
+          "mean_latency": 5.715512995199522
+        },
+        {
+          "commit_time": 18.263367916666667,
+          "mean_latency": 5.7140536212937025
+        },
+        {
+          "commit_time": 23.266320833333335,
+          "mean_latency": 5.7157925444056525
+        },
+        {
+          "commit_time": 28.269614166666667,
+          "mean_latency": 5.7220801088240725
+        },
+        {
+          "commit_time": 33.27609,
+          "mean_latency": 5.72893118130176
+        },
+        {
+          "commit_time": 38.27525875,
+          "mean_latency": 5.72314655205329
+        },
+        {
+          "commit_time": 43.27027916666667,
+          "mean_latency": 5.722659071219005
+        },
+        {
+          "commit_time": 48.27288375,
+          "mean_latency": 5.722997237447853
+        },
+        {
+          "commit_time": 53.27382583333333,
+          "mean_latency": 5.726423599174794
+        },
+        {
+          "commit_time": 58.27551208333333,
+          "mean_latency": 5.7244411773488615
+        },
+        {
+          "commit_time": 63.27277291666667,
+          "mean_latency": 5.723665292003928
+        },
+        {
+          "commit_time": 68.26634458333334,
+          "mean_latency": 5.716373058033775
+        },
+        {
+          "commit_time": 73.265355,
+          "mean_latency": 5.714722320530875
+        },
+        {
+          "commit_time": 78.26394583333334,
+          "mean_latency": 5.712814449608077
+        },
+        {
+          "commit_time": 83.27251958333333,
+          "mean_latency": 5.721109155964845
+        },
+        {
+          "commit_time": 88.26898083333333,
+          "mean_latency": 5.7155911385087865
+        },
+        {
+          "commit_time": 93.275615,
+          "mean_latency": 5.725461265302159
+        },
+        {
+          "commit_time": 98.27099958333334,
+          "mean_latency": 5.720588607991849
+        },
+        {
+          "commit_time": 103.26187166666666,
+          "mean_latency": 5.709661088453696
+        },
+        {
+          "commit_time": 108.27578125,
+          "mean_latency": 5.727375688502662
+        },
+        {
+          "commit_time": 113.26931333333333,
+          "mean_latency": 5.721217234902185
+        },
+        {
+          "commit_time": 118.27191,
+          "mean_latency": 5.717945540475701
+        },
+        {
+          "commit_time": 140.41666666666666,
+          "mean_latency": 18.221025266666658
+        },
+        {
+          "commit_time": 147.06205041666666,
+          "mean_latency": 12.162075665971344
+        },
+        {
+          "commit_time": 151.21358125,
+          "mean_latency": 7.46682116969578
+        },
+        {
+          "commit_time": 154.04826166666666,
+          "mean_latency": 4.899571401600042
+        },
+        {
+          "commit_time": 156.09718916666665,
+          "mean_latency": 3.446697482366811
+        },
+        {
+          "commit_time": 157.7079925,
+          "mean_latency": 2.6596302786646677
+        },
+        {
+          "commit_time": 159.15355916666667,
+          "mean_latency": 2.2544885035722144
+        },
+        {
+          "commit_time": 160.43173583333333,
+          "mean_latency": 1.9822170329752213
+        },
+        {
+          "commit_time": 161.6511075,
+          "mean_latency": 1.8527098242505449
+        },
+        {
+          "commit_time": 168.05542875,
+          "mean_latency": 5.307816827734501
+        },
+        {
+          "commit_time": 173.27582875,
+          "mean_latency": 5.726926342625841
+        },
+        {
+          "commit_time": 178.27393666666666,
+          "mean_latency": 5.724137869890464
+        },
+        {
+          "commit_time": 183.2707225,
+          "mean_latency": 5.721062799326251
+        },
+        {
+          "commit_time": 188.274095,
+          "mean_latency": 5.728318885026745
+        },
+        {
+          "commit_time": 193.26773791666668,
+          "mean_latency": 5.717488638186992
+        },
+        {
+          "commit_time": 198.26951125,
+          "mean_latency": 5.7181973373616675
+        },
+        {
+          "commit_time": 203.27379416666668,
+          "mean_latency": 5.721017704942907
+        },
+        {
+          "commit_time": 208.26620208333333,
+          "mean_latency": 5.716027362728874
+        },
+        {
+          "commit_time": 213.27612958333333,
+          "mean_latency": 5.727347968762312
+        },
+        {
+          "commit_time": 218.26897291666666,
+          "mean_latency": 5.717489777987816
+        },
+        {
+          "commit_time": 223.2741425,
+          "mean_latency": 5.724436149298835
+        },
+        {
+          "commit_time": 228.26684333333333,
+          "mean_latency": 5.714232144650184
+        },
+        {
+          "commit_time": 233.27757041666666,
+          "mean_latency": 5.725921426069504
+        },
+        {
+          "commit_time": 238.26832375,
+          "mean_latency": 5.716302633731836
+        },
+        {
+          "commit_time": 243.27040583333334,
+          "mean_latency": 5.721672314447559
+        },
+        {
+          "commit_time": 248.25564125,
+          "mean_latency": 5.706247861679451
+        },
+        {
+          "commit_time": 253.27125291666667,
+          "mean_latency": 5.721370755965279
+        },
+        {
+          "commit_time": 258.27294708333335,
+          "mean_latency": 5.724134035001637
+        },
+        {
+          "commit_time": 263.2705325,
+          "mean_latency": 5.720871108191738
+        },
+        {
+          "commit_time": 268.27953375,
+          "mean_latency": 5.73086514086124
+        },
+        {
+          "commit_time": 273.27517958333334,
+          "mean_latency": 5.722855942415799
+        },
+        {
+          "commit_time": 278.2647929166667,
+          "mean_latency": 5.712070553343208
+        },
+        {
+          "commit_time": 283.2710945833333,
+          "mean_latency": 5.725040354160618
+        },
+        {
+          "commit_time": 288.2684345833333,
+          "mean_latency": 5.720998374272317
+        },
+        {
+          "commit_time": 293.27593958333335,
+          "mean_latency": 5.724711703283722
+        },
+        {
+          "commit_time": 298.2734458333333,
+          "mean_latency": 5.725794761486756
+        }
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.11.1",
+    "numpy": "2.3.5",
+    "platform": "Windows-10-10.0.26200-SP0"
+  }
+}

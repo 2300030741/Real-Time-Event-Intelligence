@@ -1,0 +1,26 @@
+{
+  "run": "visual-demo",
+  "seed": 13,
+  "records": 100000,
+  "valid_records": 98000,
+  "unique_valid_ids": 96500,
+  "duplicate_records": 1500,
+  "invalid_records": 2000,
+  "types": {
+    "click": 28766,
+    "sensor": 18760,
+    "purchase": 18991,
+    "page_view": 31483
+  },
+  "quarantine_reasons": {
+    "invalid_timestamp": 319,
+    "missing_or_invalid_event_id": 331,
+    "missing_or_invalid_user_id": 331,
+    "invalid_value": 348,
+    "unknown_event_type": 358,
+    "malformed_json": 313
+  },
+  "event_time_start": "2026-11-24T11:49:01.887611+00:00",
+  "event_time_end": "2026-11-24T18:08:35+00:00",
+  "file": "visual-events.jsonl.gz"
+}

@@ -1,0 +1,11 @@
+{
+  "run": "visual-demo",
+  "source_records_scanned": 197436,
+  "expected_unique_valid_ids": 96500,
+  "observed_unique_valid_ids_before_repair": 96500,
+  "missing_unique_valid_ids": 0,
+  "expected_source_records": 100000,
+  "missing_source_occurrences": 0,
+  "repair_delivered": 0,
+  "status": "complete"
+}

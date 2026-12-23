@@ -1,0 +1,206 @@
+{
+  "evidence_kind": "physical_docker_measurement",
+  "run": "benchmark-59dc27e80e",
+  "seed": 13,
+  "source_records": 1000,
+  "offered_rate": 100.0,
+  "delivery_seconds": 16.504840947000048,
+  "elapsed_seconds": 153.7634925099992,
+  "unique_valid_expected": 975,
+  "unique_valid_observed": 975,
+  "invalid_input": 12,
+  "observed_completed_unique_ids_per_second": 6.3409069609718705,
+  "note": "Finite-workload completion rate, including startup/polling; not sustained maximum capacity.",
+  "observations": [
+    {
+      "elapsed_seconds": 23.632095904999005,
+      "silver_rows": 0,
+      "kafka_offset_lag": 1000,
+      "latest_batch": {
+        "batch_id": 10,
+        "committed_at": "2026-11-25T14:45:39.172528+00:00",
+        "raw_records": 100,
+        "valid_records": 100,
+        "quarantined": 0,
+        "accepted": 100,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 40.06870970000091,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:32:03.440888"
+      }
+    },
+    {
+      "elapsed_seconds": 37.08202852899922,
+      "silver_rows": 0,
+      "kafka_offset_lag": 981,
+      "latest_batch": {
+        "batch_id": 10,
+        "committed_at": "2026-11-25T14:45:39.172528+00:00",
+        "raw_records": 100,
+        "valid_records": 100,
+        "quarantined": 0,
+        "accepted": 100,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 40.06870970000091,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:32:03.440888"
+      }
+    },
+    {
+      "elapsed_seconds": 54.16907517799882,
+      "silver_rows": 0,
+      "kafka_offset_lag": 981,
+      "latest_batch": {
+        "batch_id": 10,
+        "committed_at": "2026-11-25T14:45:39.172528+00:00",
+        "raw_records": 100,
+        "valid_records": 100,
+        "quarantined": 0,
+        "accepted": 100,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 40.06870970000091,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:32:03.440888"
+      }
+    },
+    {
+      "elapsed_seconds": 66.01740470499863,
+      "silver_rows": 0,
+      "kafka_offset_lag": 981,
+      "latest_batch": {
+        "batch_id": 10,
+        "committed_at": "2026-11-25T14:45:39.172528+00:00",
+        "raw_records": 100,
+        "valid_records": 100,
+        "quarantined": 0,
+        "accepted": 100,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 40.06870970000091,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:32:03.440888"
+      }
+    },
+    {
+      "elapsed_seconds": 77.46244708999984,
+      "silver_rows": 19,
+      "kafka_offset_lag": 0,
+      "latest_batch": {
+        "batch_id": 10,
+        "committed_at": "2026-11-25T14:45:39.172528+00:00",
+        "raw_records": 100,
+        "valid_records": 100,
+        "quarantined": 0,
+        "accepted": 100,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 40.06870970000091,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:32:03.440888"
+      }
+    },
+    {
+      "elapsed_seconds": 92.40042710999842,
+      "silver_rows": 19,
+      "kafka_offset_lag": 0,
+      "latest_batch": {
+        "batch_id": 11,
+        "committed_at": "2026-11-25T14:47:29.495316+00:00",
+        "raw_records": 19,
+        "valid_records": 19,
+        "quarantined": 0,
+        "accepted": 19,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 43.19741319399873,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:33:58.570285"
+      }
+    },
+    {
+      "elapsed_seconds": 117.30958596599885,
+      "silver_rows": 19,
+      "kafka_offset_lag": 0,
+      "latest_batch": {
+        "batch_id": 11,
+        "committed_at": "2026-11-25T14:47:29.495316+00:00",
+        "raw_records": 19,
+        "valid_records": 19,
+        "quarantined": 0,
+        "accepted": 19,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 43.19741319399873,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:33:58.570285"
+      }
+    },
+    {
+      "elapsed_seconds": 132.13538860900007,
+      "silver_rows": 19,
+      "kafka_offset_lag": 0,
+      "latest_batch": {
+        "batch_id": 11,
+        "committed_at": "2026-11-25T14:47:29.495316+00:00",
+        "raw_records": 19,
+        "valid_records": 19,
+        "quarantined": 0,
+        "accepted": 19,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 43.19741319399873,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:33:58.570285"
+      }
+    },
+    {
+      "elapsed_seconds": 153.76242597799865,
+      "silver_rows": 975,
+      "kafka_offset_lag": 0,
+      "latest_batch": {
+        "batch_id": 11,
+        "committed_at": "2026-11-25T14:47:29.495316+00:00",
+        "raw_records": 19,
+        "valid_records": 19,
+        "quarantined": 0,
+        "accepted": 19,
+        "duplicates_suppressed": 0,
+        "duration_seconds": 43.19741319399873,
+        "commit_latency_seconds": {
+          "p50": null,
+          "p95": null,
+          "p99": null
+        },
+        "watermark_cutoff": "2026-11-25T14:33:58.570285"
+      }
+    }
+  ],
+  "recorded_at": "2026-11-25T14:48:47.485263+00:00"
+}

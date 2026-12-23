@@ -1,0 +1,11 @@
+{
+  "kind": "executor",
+  "evidence_kind": "physical_failure_test",
+  "run": "fault-executor-b68a9c4e",
+  "sent": 100,
+  "started": 1795617838.5703065,
+  "producer_delivery_seconds": 1.2228162288665771,
+  "status": "passed",
+  "reconciled": 100,
+  "observed_recovery_seconds": 102.9028046131134
+}
